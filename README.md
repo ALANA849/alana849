@@ -62,7 +62,7 @@
  
 📧 **E-mail:** allannapattty@gmail.com
  
-💻 **GitHub:** [SEU_USUARIO](https://github.com/ALANA849)
+💻 **GitHub:** [github.com/Alana849](https://github.com/Alana849)
  
 ---
  
